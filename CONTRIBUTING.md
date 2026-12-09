@@ -5,7 +5,7 @@ Issues and pull requests are welcome. Report security problems privately, as des
 
 ## Set up
 
-```sh
+```fish
 uv sync --locked
 git config core.hooksPath .githooks
 ```
@@ -14,15 +14,16 @@ The pre-push hook runs the anonymization gate in `tests/test_no_identifiers.py`.
 
 ## Before opening a pull request
 
-```sh
+```fish
 uv run pytest
 uv run ruff check
 uv run ruff format --check
 uv run mypy
 ```
 
-All four must pass. Documentation changes also need
-`uvx --from zensical==0.0.65 zensical build --strict`.
+All four must pass. Documentation changes also need `zensical build --strict`, using the version
+pinned in `requirements-docs.txt` and installed from `requirements-docs.lock`. A change to
+`requirements-docs.txt` must regenerate the lock in the same commit (command in `AGENTS.md`).
 
 ## Rules
 
