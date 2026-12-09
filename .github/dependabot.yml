@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ci
+      include: scope
     cooldown:
       default-days: 7
     groups:
@@ -13,6 +16,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
     cooldown:
       default-days: 7
     groups:
@@ -24,6 +30,9 @@ updates:
       - dependency-name: zensical
     schedule:
       interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
     cooldown:
       default-days: 7
     groups:
