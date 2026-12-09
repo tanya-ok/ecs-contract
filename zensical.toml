@@ -8,6 +8,7 @@ edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["assets/overview.css"]
+exclude_docs = "publication-readiness.md"
 nav = [
   { "Home" = "index.md" },
   { "Demo" = "demo.md" },
@@ -20,7 +21,6 @@ nav = [
   { "Prior art" = "prior-art.md" },
 ] },
   { "For maintainers" = [
-  { "Publication readiness" = "publication-readiness.md" },
   { "Development plan" = "development-plan.md" },
 ] },
 ]

@@ -252,7 +252,7 @@ Further reading:
 - [docs/infrastructure.md](docs/infrastructure.md), the construct and the Terraform equivalent
 - [docs/prior-art.md](docs/prior-art.md), what exists and where this fits
 - [docs/demo.md](docs/demo.md), the local demo and the live AWS run of 2026-10-13
-- [docs/development-plan.md](docs/development-plan.md), the 2026-10-04 review and next milestones
+- [docs/development-plan.md](docs/development-plan.md), the roadmap
 
 ## Principles
 
