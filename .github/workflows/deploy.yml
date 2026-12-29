@@ -127,7 +127,7 @@ jobs:
         run: |
           uv sync --quiet --locked --no-dev --extra aws --no-editable --project .ecs-contract
           echo "$RUNNER_TEMP/ecsc/bin" >> "$GITHUB_PATH"
-      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ inputs.role-to-assume }}
           aws-region: ${{ inputs.aws-region }}
@@ -176,7 +176,7 @@ jobs:
           ecsc sync "${args[@]}"
       - name: Register, update the service, wait
         id: deploy
-        uses: aws-actions/amazon-ecs-deploy-task-definition@a00d4d57ac0de1a99b39fe469f3d898d38717c2b # v2.6.4
+        uses: aws-actions/amazon-ecs-deploy-task-definition@9063232df05ea8445e5f7a43715a5e9b8a5cfa9f # v2.6.5
         with:
           task-definition: ${{ runner.temp }}/task-definition.json
           cluster: ${{ inputs.cluster }}
